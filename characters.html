@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Characters | Characters Wiki</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="m-0 bg-[var(--background)] text-white" style="font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">
+    <header>
+        <nav class="sticky top-0 z-[100] flex items-center justify-evenly bg-[var(--dark)] p-[5px] max-[425px]:p-[10px]">
+            <a href="index.html"><img src="img/Logo.jpg" alt="Characters Wiki logo" class="w-[70px] max-[425px]:w-[60px]"></a>
+            <ul class="my-4 flex list-none gap-[30px] pl-10 max-[425px]:gap-3">
+                <li><a href="index.html" class="text-white no-underline transition-colors hover:text-[var(--accent)]">Home</a></li>
+                <li><a href="characters.html" class="border-b-[3px] border-[var(--accent)] text-[var(--accent)] no-underline">Characters</a></li>
+                <li><a href="games.html" class="text-white no-underline transition-colors hover:text-[var(--accent)]">Games</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="Characters" class="w-full box-border bg-[var(--background)] px-5 py-[50px] text-white max-[560px]:px-4 max-[560px]:py-[30px]">
+        <h1 class="mb-[50px] py-5 text-center text-[33px] font-bold max-[560px]:mb-[30px]">Explore Characters</h1>
+
+        <section id="witcher" class="mx-auto mb-[50px] w-full max-w-[1100px]">
+            <h2 class="mb-[25px] text-center text-2xl font-bold">The Witcher 3</h2>
+            <div class="mx-auto grid w-full max-w-[1000px] grid-cols-1 justify-items-center gap-[30px] min-[561px]:grid-cols-2 min-[901px]:grid-cols-3 min-[901px]:gap-[30px]">
+                <a href="character.html?id=geralt" class="block w-full max-w-[320px] min-w-0 text-center text-[18px] no-underline transition-transform duration-300 hover:scale-[1.03] max-[560px]:hover:scale-100">
+                    <img src="img/character1-1024.png" alt="Geralt of Rivia" class="block aspect-[3/4] w-full object-cover">
+                    <div class="px-2.5 py-[15px]"><h3 class="font-bold text-white">Geralt of Rivia</h3></div>
+                </a>
+                <a href="character.html?id=ciri" class="block w-full max-w-[320px] min-w-0 text-center text-[18px] no-underline transition-transform duration-300 hover:scale-[1.03] max-[560px]:hover:scale-100">
+                    <img src="img/ciri.jpg" alt="Ciri" class="block aspect-[3/4] w-full object-cover">
+                    <div class="px-2.5 py-[15px]"><h3 class="font-bold text-white">Ciri</h3></div>
+                </a>
+                <a href="character.html?id=yennefer" class="block w-full max-w-[320px] min-w-0 text-center text-[18px] no-underline transition-transform duration-300 hover:scale-[1.03] max-[560px]:hover:scale-100">
+                    <img src="img/yennefer.png" alt="Yennefer" class="block aspect-[3/4] w-full object-cover">
+                    <div class="px-2.5 py-[15px]"><h3 class="font-bold text-white">Yennefer</h3></div>
+                </a>
+            </div>
+        </section>
+
+        <section id="cyberpunk" class="mx-auto mb-[50px] w-full max-w-[1100px]">
+            <h2 class="mb-[25px] text-center text-2xl font-bold">Cyberpunk 2077</h2>
+            <div class="mx-auto grid w-full max-w-[1000px] grid-cols-1 justify-items-center gap-[30px] min-[561px]:grid-cols-2 min-[901px]:grid-cols-3">
+                <a href="character.html?id=v" class="block w-full max-w-[320px] min-w-0 text-center text-[18px] no-underline transition-transform duration-300 hover:scale-[1.03] max-[560px]:hover:scale-100">
+                    <img src="img/character3.jpg" alt="V" class="block aspect-[3/4] w-full object-cover">
+                    <div class="px-2.5 py-[15px]"><h3 class="font-bold text-white">V</h3></div>
+                </a>
+                <a href="character.html?id=johnny" class="block w-full max-w-[320px] min-w-0 text-center text-[18px] no-underline transition-transform duration-300 hover:scale-[1.03] max-[560px]:hover:scale-100">
+                    <img src="img/johhny.jpg" alt="Johnny Silverhand" class="block aspect-[3/4] w-full object-cover">
+                    <div class="px-2.5 py-[15px]"><h3 class="font-bold text-white">Johnny Silverhand</h3></div>
+                </a>
+                <a href="character.html?id=panam" class="block w-full max-w-[320px] min-w-0 text-center text-[18px] no-underline transition-transform duration-300 hover:scale-[1.03] max-[560px]:hover:scale-100">
+                    <img src="img/panam.webp" alt="Panam Palmer" class="block aspect-[3/4] w-full object-cover">
+                    <div class="px-2.5 py-[15px]"><h3 class="font-bold text-white">Panam Palmer</h3></div>
+                </a>
+            </div>
+        </section>
+
+        <section id="sekiro" class="mx-auto mb-[50px] w-full max-w-[1100px]">
+            <h2 class="mb-[25px] text-center text-2xl font-bold">Sekiro: Shadows Die Twice</h2>
+            <div class="mx-auto grid w-full max-w-[1000px] grid-cols-1 justify-items-center gap-[30px] min-[561px]:grid-cols-2 min-[901px]:grid-cols-3">
+                <a href="character.html?id=sekiro" class="block w-full max-w-[320px] min-w-0 text-center text-[18px] no-underline transition-transform duration-300 hover:scale-[1.03] max-[560px]:hover:scale-100">
+                    <img src="img/character2.jpg" alt="Sekiro" class="block aspect-[3/4] w-full object-cover">
+                    <div class="px-2.5 py-[15px]"><h3 class="font-bold text-white">Sekiro</h3></div>
+                </a>
+                <a href="character.html?id=kuro" class="block w-full max-w-[320px] min-w-0 text-center text-[18px] no-underline transition-transform duration-300 hover:scale-[1.03] max-[560px]:hover:scale-100">
+                    <img src="img/kuro.webp" alt="Kuro, The Divine Heir" class="block aspect-[3/4] w-full object-cover">
+                    <div class="px-2.5 py-[15px]"><h3 class="font-bold text-white">Kuro, The Divine Heir</h3></div>
+                </a>
+                <a href="character.html?id=emma" class="block w-full max-w-[320px] min-w-0 text-center text-[18px] no-underline transition-transform duration-300 hover:scale-[1.03] max-[560px]:hover:scale-100">
+                    <img src="img/emma.jpg" alt="Emma" class="block aspect-[3/4] w-full object-cover">
+                    <div class="px-2.5 py-[15px]"><h3 class="font-bold text-white">Emma</h3></div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="flex justify-center bg-[var(--dark)] p-[5px]">
+        <div class="flex items-center gap-[10px] text-white">
+            <img src="img/Logo.jpg" alt="Characters Wiki logo" class="w-[70px] max-[425px]:w-[60px]">
+            <p class="my-4">&copy; 2026 Characters Wiki. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

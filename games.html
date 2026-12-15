@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Games | Characters Wiki</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="m-0 bg-[var(--background)] text-white" style="font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">
+    <header>
+        <nav class="sticky top-0 z-[100] flex items-center justify-evenly bg-[var(--dark)] p-[5px] max-[425px]:p-[10px]">
+            <a href="index.html"><img src="img/Logo.jpg" alt="Characters Wiki logo" class="w-[70px] max-[425px]:w-[60px]"></a>
+            <ul class="my-4 flex list-none gap-[30px] pl-10 max-[425px]:gap-3">
+                <li><a href="index.html" class="text-white no-underline transition-colors hover:text-[var(--accent)]">Home</a></li>
+                <li><a href="characters.html" class="text-white no-underline transition-colors hover:text-[var(--accent)]">Characters</a></li>
+                <li><a href="games.html" class="border-b-[3px] border-[var(--accent)] text-[var(--accent)] no-underline">Games</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="Games" class="min-h-screen bg-[var(--background)] px-5 pb-20 pt-[50px] text-white">
+        <section class="mb-[55px] text-center">
+            <h1 class="mb-[15px] text-[35px] font-bold max-[560px]:text-[28px]">Explore Games</h1>
+            <p class="text-[var(--muted)]">Discover the worlds behind your favorite characters.</p>
+        </section>
+
+        <section class="mx-auto grid max-w-[1100px] grid-cols-1 gap-[30px] min-[561px]:grid-cols-2 min-[851px]:grid-cols-3">
+            <article class="overflow-hidden bg-[var(--surface)] transition-transform duration-300 hover:-translate-y-[5px]">
+                <img src="img/witcher-background.jpg" alt="The Witcher 3" class="block aspect-[3/4] w-full object-cover">
+                <div class="p-5">
+                    <h2 class="mb-3 text-[21px] font-bold">The Witcher 3: Wild Hunt</h2>
+                    <p class="text-[14px] text-[var(--accent)]">2015 · Action RPG</p>
+                    <p class="my-4 leading-relaxed text-[var(--muted)]">Explore a vast fantasy world filled with monsters, magic, political conflicts, and unforgettable characters.</p>
+                    <a href="characters.html#witcher" class="mt-2 inline-block text-[var(--accent)] no-underline hover:underline">Explore Characters</a>
+                </div>
+            </article>
+
+            <article class="overflow-hidden bg-[var(--surface)] transition-transform duration-300 hover:-translate-y-[5px]">
+                <img src="img/cyberpunk-background.jpg" alt="Cyberpunk 2077" class="block aspect-[3/4] w-full object-cover">
+                <div class="p-5">
+                    <h2 class="mb-3 text-[21px] font-bold">Cyberpunk 2077</h2>
+                    <p class="text-[14px] text-[var(--accent)]">2020 · Action RPG</p>
+                    <p class="my-4 leading-relaxed text-[var(--muted)]">Enter Night City, a futuristic metropolis shaped by technology, corporations, and the struggle for survival.</p>
+                    <a href="characters.html#cyberpunk" class="mt-2 inline-block text-[var(--accent)] no-underline hover:underline">Explore Characters</a>
+                </div>
+            </article>
+
+            <article class="overflow-hidden bg-[var(--surface)] transition-transform duration-300 hover:-translate-y-[5px] min-[561px]:col-span-2 min-[851px]:col-span-1">
+                <img src="img/sekiro-background.jpg" alt="Sekiro: Shadows Die Twice" class="block aspect-[3/4] w-full object-cover">
+                <div class="p-5">
+                    <h2 class="mb-3 text-[21px] font-bold">Sekiro: Shadows Die Twice</h2>
+                    <p class="text-[14px] text-[var(--accent)]">2019 · Action Adventure</p>
+                    <p class="my-4 leading-relaxed text-[var(--muted)]">Experience a dangerous journey through a fictional Sengoku-era Japan filled with powerful enemies and secrets.</p>
+                    <a href="characters.html#sekiro" class="mt-2 inline-block text-[var(--accent)] no-underline hover:underline">Explore Characters</a>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer class="flex justify-center bg-[var(--dark)] p-[5px]">
+        <div class="flex items-center gap-[10px] text-white">
+            <img src="img/Logo.jpg" alt="Characters Wiki logo" class="w-[70px] max-[425px]:w-[60px]">
+            <p class="my-4">&copy; 2026 Characters Wiki. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,13 @@
+/* Цвета сайта хранятся здесь */
+:root {
+    --dark: #0E1318;
+    --background: #11151A;
+    --surface: #14171C;
+    --accent: #70A5E8;
+    --muted: #B9C2CF;
+}
+
+/* Общая плавная прокрутка */
+html {
+    scroll-behavior: smooth;
+}
